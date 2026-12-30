@@ -1,4 +1,4 @@
-# Polaris (RightWayAI, Inc.)
+# RightWay AI (Polaris)
 
 [Enterprise AI Agent OS](https://getpolaris.us/) · [Forward Deployed Engineering](https://getpolaris.us/fde/) · [Polaris-Mist API and benchmarks](https://getpolaris.us/mist/api/) · [Install](https://getpolaris.us/mist/install) · [Contact](https://getpolaris.us/about/)
 
